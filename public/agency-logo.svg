@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Premium Gold Gradient for Energy, Success, and Vitality -->
+    <linearGradient id="premiumGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD000" />
+      <stop offset="50%" stop-color="#FFBE0B" />
+      <stop offset="100%" stop-color="#FF9100" />
+    </linearGradient>
+    
+    <!-- Dark Tech Core Gradient -->
+    <linearGradient id="cyberCharcoal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A1A1E" />
+      <stop offset="100%" stop-color="#0F0F11" />
+    </linearGradient>
+
+    <!-- Ambient Shadow for depth -->
+    <filter id="subtleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Layer (Optional, remove if you want a transparent logo) -->
+  <rect width="100%" height="100%" fill="#0F0F11" rx="24"/>
+
+  <!-- LOGO MARK GROUP (Centered) -->
+  <g transform="translate(0, 15)">
+    
+    <!-- LEFT WINGS (Digital Broadcast/Wi-Fi Influence Waves) -->
+    <g id="left-wings">
+      <!-- Outer Wave (Low Opacity) -->
+      <path d="M210 210 C130 140, 40 180, 90 270 C110 300, 160 250, 210 210 Z" 
+            fill="url(#premiumGold)" opacity="0.25" />
+      <!-- Mid Wave (Medium Opacity) -->
+      <path d="M220 225 C160 170, 80 200, 120 270 C140 290, 180 250, 220 225 Z" 
+            fill="url(#premiumGold)" opacity="0.6" />
+      <!-- Inner Core Wing (Solid) -->
+      <path d="M230 240 C190 195, 130 215, 160 270 C180 285, 210 260, 230 240 Z" 
+            fill="url(#premiumGold)" filter="url(#subtleGlow)" />
+    </g>
+
+    <!-- RIGHT WINGS (Symmetrical Digital Waves) -->
+    <g id="right-wings">
+      <!-- Outer Wave -->
+      <path d="M290 210 C370 140, 460 180, 410 270 C390 300, 340 250, 290 210 Z" 
+            fill="url(#premiumGold)" opacity="0.25" />
+      <!-- Mid Wave -->
+      <path d="M280 225 C340 170, 420 200, 380 270 C360 290, 320 250, 280 225 Z" 
+            fill="url(#premiumGold)" opacity="0.6" />
+      <!-- Inner Core Wing -->
+      <path d="M270 240 C310 195, 370 215, 340 270 C320 285, 290 260, 270 240 Z" 
+            fill="url(#premiumGold)" filter="url(#subtleGlow)" />
+    </g>
+
+    <!-- ANTENNAE (The Tech Receivers) -->
+    <g id="antennae" stroke="url(#premiumGold)" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M225 180 Q200 130, 160 140" />
+      <path d="M275 180 Q300 130, 340 140" />
+      <!-- Antenna Nodes -->
+      <circle cx="160" cy="140" r="6" fill="#FFFFFF" stroke="url(#premiumGold)" stroke-width="2" />
+      <circle cx="340" cy="140" r="6" fill="#FFFFFF" stroke="url(#premiumGold)" stroke-width="2" />
+    </g>
+
+    <!-- BEE BODY (The Data Hexagon Shield) -->
+    <g id="body">
+      <!-- Main Shield Base -->
+      <path d="M250 180 L310 220 L310 310 L250 380 L190 310 L190 220 Z" 
+            fill="url(#cyberCharcoal)" stroke="url(#premiumGold)" stroke-width="6" stroke-linejoin="round" filter="url(#subtleGlow)"/>
+      
+      <!-- Cyber/Influence Stripes (Data Stream Concept) -->
+      <path d="M202 250 L298 250" stroke="url(#premiumGold)" stroke-width="6" stroke-linecap="round" />
+      <path d="M208 285 L292 285" stroke="url(#premiumGold)" stroke-width="6" stroke-linecap="round" />
+      <path d="M220 320 L280 320" stroke="url(#premiumGold)" stroke-width="6" stroke-linecap="round" />
+      
+      <!-- The Influence Spark Core -->
+      <polygon points="250,205 255,217 268,217 258,225 262,238 250,230 238,238 242,225 232,217 245,217" 
+               fill="#FFFFFF" />
+    </g>
+  </g>
+</svg>
